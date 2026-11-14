@@ -17,9 +17,15 @@
     ./hardware-configuration.nix
     ../../modules/server/base.nix
     ../../modules/server/users.nix
-    ../../modules/server/qemu-guest.nix
+    ../../modules/server/proxmox-guest.nix
     ../../modules/server/caddy-reverse-proxy.nix
   ];
+
+  proxmoxGuest = {
+    cores = 2;
+    memory = 4096;
+    diskSize = "16384";
+  };
 
   modules.caddyReverseProxy = {
     enable = true;
