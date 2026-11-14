@@ -5,7 +5,7 @@
     cifs-utils
   ];
   fileSystems."/home/niki/mediapool" = {
-    device = "//nas.trester.net/mediapool";
+    device = "//nas.int.trester.net/mediapool";
     fsType = "cifs";
     options = let
       # this line prevents hanging on network split
