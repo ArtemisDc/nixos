@@ -7,7 +7,10 @@
     hyprlock
     hyprshot
     dunst
+
+    #topbar
     waybar
+    pulseaudio
     # dmenue
     rofi
 
