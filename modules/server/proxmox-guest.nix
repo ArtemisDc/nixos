@@ -120,7 +120,6 @@ in
     boot.kernelParams = mkIf cfg.serialConsole [ "console=ttyS0,115200" ];
     # systemd-boot keeps every generation by default, which fills the small ESP.
     boot.loader.systemd-boot.configurationLimit = 6;
-    boot.loader.efi.canTouchEfiVariables = true;
     networking.useDHCP = lib.mkDefault true;
   };
 }
