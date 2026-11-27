@@ -50,6 +50,7 @@
       "jellyfin.trester.net" = { upstream = "http://jellyfin.int.trester.net:80"; public = true; };
       "matrix.trester.net" = { upstream = "http://192.168.30.230:8008"; public = true; };
       "autobrr.trester.net".upstream = "http://autobrr.int.trester.net:7474";
+      "pve.trester.net".upstream = "http://192.168.10.218:8006";
     };
     ddns = {
       enable = true;
