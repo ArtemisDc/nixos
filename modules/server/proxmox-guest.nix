@@ -95,7 +95,6 @@ in
       qemuConf = {
         name = cfg.name;
         inherit (cfg) cores memory diskSize additionalSpace;
-        cpuType = cfg.cpuType;
         bios = if cfg.uefi then "ovmf" else "seabios";
         virtio0 = "${cfg.storage}:vm-9999-disk-0,${diskOptions}";
         net0 = "virtio=00:00:00:00:00:00,bridge=${cfg.bridge},firewall=1,queues=${toString netQueues}"
@@ -103,6 +102,7 @@ in
       };
       qemuExtraConf =
         {
+          cpu = cfg.cpuType;
           agent = "enabled=1,fstrim_cloned_disks=1";  # trim after clone/migrate/restore
           rng0 = "source=/dev/urandom";               # virtio-rng, avoids entropy starvation
           tablet = 0;                                 # headless, saves idle CPU
