@@ -23,7 +23,7 @@
   proxmoxGuest = {
     cores = 2;
     memory = 4096;
-    diskSize = "16384";
+    diskSize = 16384;
   };
 
   modules.caddyReverseProxy = {
